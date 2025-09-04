@@ -1,6 +1,7 @@
   .container {
     max-width: 960px;
   }
+
   main {
     min-height: calc(100vh - 215px);
   }
@@ -8,4 +9,16 @@
   .cont {
     overflow: auto;
     height: 200px;
+  }
+
+  #contenedor li {
+    background-color: white;
+    padding: 10px 15px;
+    border-bottom: 0.3px solid rgb(227, 220, 220);
+    overflow-wrap: break-word;
+  }
+
+  #contenedor li:hover {
+    background-color: rgb(208, 214, 222);
+    transition: all 3s ease-out;
   }
